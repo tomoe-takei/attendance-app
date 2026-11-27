@@ -19,7 +19,6 @@ class TestUserSeeder extends Seeder
             [
                 'user_name' => 'ユーザー1（一般）',
                 'password' => Hash::make('password'),
-                'role' => 'user',
                 'admin_status' => false,
                 'email_verified_at' => now(),
             ]
