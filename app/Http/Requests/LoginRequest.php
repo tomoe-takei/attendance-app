@@ -32,7 +32,8 @@ class LoginRequest extends FortifyLoginRequest
     {
         return [
             'email.required' =>'メールアドレスを入力してください',
-            'password.required' =>'パスワードを入力してください'
+            'password.required' =>'パスワードを入力してください',
+            'password.min' => 'パスワードは、8文字以上で入力してください'
             ];
     }
 }
