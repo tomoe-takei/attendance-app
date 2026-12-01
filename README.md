@@ -75,7 +75,7 @@ cp .env.example .env
 ./vendor/bin/sail npm run dev
 ```
 
-Viteを起動した状態で、ブラウザから http://localhost にアクセスしてください。
+Viteを起動した状態で、ブラウザから http://localhost/login にアクセスしてください。
 
 ## 使用技術（実行環境）
 
